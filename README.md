@@ -60,3 +60,6 @@ Browser	Chrome, Edge, Firefox( latest version)
 Internet	Stable connection required
 Environment	Streamlit-supported system
 Device	Desktop or laptop recommend
+
+
+Streamlit application link "https://anonymization-system-dxyedaze6jm4rkhteeu3wx.streamlit.app/ "
